@@ -86,3 +86,20 @@ Run-time polymorphism: the overridden calculatePay() and getRole() methods. Java
 
 Each employee prints the correct role even though the array type is Employee[] because Java looks at the actual object, not the type of the variable, when it calls an overridden method.
 
+##Question 4: Abstraction
+Output:
+```
+SMS to 0244284867: Lectures start at 8am. (GHS 0.05)
+SMS to 0209872155: Reminder: Reminder: Reminder: ... (GHS 0.10)
+Email to bbassaw@st.ug.edu.gh: Your results are now available... (GHS 0.00)
+Push to tok_csd01122: New notice from the faculty. (GHS 0.00)
+FAILED: invalid recipient for Email: wrong-address
+Total cost: GHS 0.15
+SMS to 0244284867 scheduled for 2027-01-04 08:00
+SMS to 0209872155 scheduled for 2027-01-04 08:00
+Email to bbassaw@st.ug.edu.gh scheduled for 2027-01-04 08:00
+```
+Compiler error for new notification:
+```
+java: Notification is abstract; cannot be instantiated
+```
