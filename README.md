@@ -103,3 +103,4 @@ Compiler error for new notification:
 ```
 java: Notification is abstract; cannot be instantiated
 ```
+Notification is an abstract class because all notifications share fields, a constructor and the send() method. Schedulable is an interface because it only describes an ability that some notifications have (SMS and email), and others (push) do not.
